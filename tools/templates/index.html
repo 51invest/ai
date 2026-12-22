@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light" data-theme-mode="auto"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>提示词与工作流模板库 · AI 投资工具箱 · 51Invest</title><meta name="description" content="模板来自 AI 内容仓 prompts/ 的 Markdown 真源，按“提问—质询—核验”以及数据、工具选择、组合复盘分组；复制后请按你的任务替换变量，并遵守模板中的来源与边界约束。"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="canonical" href="https://ai.51invest.com/tools/templates/"><link rel="alternate" hreflang="zh-CN" href="https://ai.51invest.com/tools/templates/"><link rel="alternate" hreflang="en" href="https://ai.51invest.com/en/tools/templates/"><link rel="alternate" hreflang="x-default" href="https://ai.51invest.com/tools/templates/"><meta property="og:site_name" content="51invest"><meta property="og:type" content="website"><meta property="og:title" content="提示词与工作流模板库 · AI 投资工具箱 · 51Invest"><meta property="og:description" content="模板来自 AI 内容仓 prompts/ 的 Markdown 真源，按“提问—质询—核验”以及数据、工具选择、组合复盘分组；复制后请按你的任务替换变量，并遵守模板中的来源与边界约束。"><meta property="og:url" content="https://ai.51invest.com/tools/templates/"><meta property="og:locale" content="zh_CN"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AI 投资工具箱","url":"https://ai.51invest.com/tools/templates/","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"51invest","url":"https://51invest.com/"}}</script><script>
+      (() => {
+        const root = document.documentElement;
+        const readCookie = key => {
+          try {
+            return document.cookie.split('; ').find(value => value.startsWith(`51invest-${key}=`))?.split('=').slice(1).join('=') ?? null;
+          } catch {
+            return null;
+          }
+        };
+        const readLocal = key => {
+          try { return localStorage.getItem(`51invest-${key}`); } catch { return null; }
+        };
+        const storedTheme = readCookie('theme') || readLocal('theme');
+        const mode = ['light', 'dark', 'auto'].includes(storedTheme) ? storedTheme : 'auto';
+        const media = matchMedia('(prefers-color-scheme: dark)');
+        const apply = () => {
+          root.dataset.theme = mode === 'auto' ? (media.matches ? 'dark' : 'light') : mode;
+          root.dataset.themeMode = mode;
+        };
+        apply();
+        media.addEventListener('change', () => { if (root.dataset.themeMode === 'auto') apply(); });
+        try {
+          const storedLanguage = readCookie('language');
+          if (storedLanguage === 'en' && location.pathname === '/' && !location.search.includes('noredirect')) {
+            location.replace(`/en/${location.search}${location.hash}`);
+          }
+        } catch {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/ai.Dl4pKy0f.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header"> <div class="container core-header-inner"> <a class="brand" href="https://ai.51invest.com/" aria-label="AI 投资工具箱 · 51Invest"> <span class="brand-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="34px" width="34" height="34" alt class="mascot" loading="eager" fetchpriority="high" decoding="async"></span> <span class="brand-copy"> <span class="brand-name">AI 投资工具箱</span> <span class="brand-caption">AI INVESTING LAB · 51INVEST</span> </span> </a> <nav class="core-desktop-nav" aria-label="全站导航"> <a class="core-nav-link" href="https://51invest.com/"> 首页 </a><a class="core-nav-link" href="https://economics.51invest.com/"> 经济学 </a><a class="core-nav-link" href="https://finance.51invest.com/"> 金融 </a><a class="core-nav-link" href="https://invest.51invest.com/"> 投资 </a><a class="core-nav-link" href="https://history.51invest.com/"> 历史 </a><a class="core-nav-link" href="https://curriculum.51invest.com/"> 课程 </a><a class="core-nav-link" href="https://charts.51invest.com/"> 图表 </a><a class="core-nav-link active" href="https://ai.51invest.com/" aria-current="page"> AI 工具 </a><a class="core-nav-link" href="https://nav.51invest.com/"> 导航 </a> </nav> <div class="core-header-tools"> <a class="icon-button" href="/en/tools/templates/" hreflang="en" lang="en" data-language-link="en" aria-label="Switch to English" title="Switch to English"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>     <path d="M4 5h10"></path><path d="M9 3v2"></path><path d="M6 5c0 5 3 8 8 9"></path><path d="M12 11c-1 4-4 7-8 8"></path><path d="m14 20 4-10 4 10"></path><path d="M15.5 17h5"></path>            </svg> <span>EN</span> </a> <button class="icon-button theme-button" type="button" data-theme-toggle aria-label="切换主题" title="切换主题" data-label-auto="主题：跟随系统" data-label-light="主题：浅色" data-label-dark="主题：深色"> <span class="theme-icon" data-theme-icon="auto"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>        <circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17"></path><path d="M12 7a5 5 0 0 1 0 10" fill="currentColor" stroke="none"></path>         </svg></span> <span class="theme-icon" data-theme-icon="light"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>       <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>          </svg></span> <span class="theme-icon" data-theme-icon="dark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>      <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>           </svg></span> <span class="theme-text" data-theme-text="auto">自动</span> <span class="theme-text" data-theme-text="light">浅色</span> <span class="theme-text" data-theme-text="dark">深色</span> </button> </div> </div> </header> <main id="main" class="site-main">  <section class="ai-doc"> <div class="container"> <p class="core-breadcrumb"><a href="/">AI 投资工具箱</a><span aria-hidden="true">/</span><a href="/tools/">AI 工具</a><span aria-hidden="true">/</span><span>提示词与工作流模板库</span></p> <p class="eyebrow" style="margin-top:14px">TEMPLATE LIBRARY</p> <h1>提示词与工作流模板库</h1> <p class="lede">模板来自 AI 内容仓 prompts/ 的 Markdown 真源，按“提问—质询—核验”以及数据、工具选择、组合复盘分组；复制后请按你的任务替换变量，并遵守模板中的来源与边界约束。</p> <div class="core-callout warning" style="margin-top:14px">辅助思考，不构成投资建议；AI 可能出错，请核验原始来源与数据。</div> <h2 style="margin-top:24px">三步研究闭环</h2> <div class="ai-step-grid" style="margin-top:12px"> <article class="ai-step-card"> <span class="charts-group-index">01</span> <strong>提问</strong> <p>先用 T1 提问包把任务、时间视角、证据与反例要求写完整。</p> </article><article class="ai-step-card"> <span class="charts-group-index">02</span> <strong>质询</strong> <p>拿到 AI 初稿后，用 T2 红队质询器逐条攻击关键假设，写出否证指标与时间窗口。</p> </article><article class="ai-step-card"> <span class="charts-group-index">03</span> <strong>核验</strong> <p>把关键数字和结论贴进 T3 输出核验表，补齐来源、单位、报告期与反例后再形成笔记。</p> </article> </div> <div class="ai-toolbar" style="margin-top:26px"> <h2 style="margin:0">30 份可复用模板</h2> <div class="core-row" data-tpl-filters role="group" aria-label="按类别筛选模板"> <button type="button" class="core-button small" data-tpl-filter="all" aria-pressed="true">全部</button><button type="button" class="core-button small" data-tpl-filter="research-loop" aria-pressed="false">提问—质询—核验</button><button type="button" class="core-button small" data-tpl-filter="data" aria-pressed="false">数据解读</button><button type="button" class="core-button small" data-tpl-filter="workflow" aria-pressed="false">工具选择</button><button type="button" class="core-button small" data-tpl-filter="review" aria-pressed="false">组合与行为</button> </div> </div> <div class="ai-template-list" data-tpl-list> <article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">T1</span> <h3 style="margin-top:8px">T1 · AI 投研提问包生成器</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="0">复制此模板</button> <a class="core-button small" href="/tools/prompt-pack/">打开对应工具 →</a> </div> </div> <p class="ai-template-scene">准备用 AI 研究一项资产、行业或宏观主题，但希望先明确范围、证据标准与输出格式，避免得到笼统、无来源或带买卖暗示的回答。</p> <pre class="ai-output-pre" data-tpl-prompt="0">你是一名审慎的投研研究助理，不是投资顾问。请研究：{{资产/主题}}。
+时间视角：{{短期 0—6 个月 / 中期 6—24 个月 / 长期 2 年以上}}。
+任务：{{理解商业模式 / 比较公司 / 梳理行业 / 检查数据 / 寻找反例}}。
+背景：{{可补充已知事实、所在市场、关注指标}}。
+
+请遵守以下约束：
+1. 把回答分成“已确认事实 / 推算 / 假设 / 观点”，不要把假设写成事实。
+2. 每个关键数字给出原始来源名称、发布日期、单位/币种、报告期与计算方式。
+3. 解释关键指标的口径差异（同比/环比、年化、经审计与否）。
+4. 列出至少两条反例、历史失败情形或会证伪核心判断的条件。
+5. 不提供评级、目标价、买卖建议或收益承诺。
+
+输出结构：
+一、问题界定与关键变量
+二、事实与数据（带来源、单位、时间）
+三、推算过程（公式与假设显式写出）
+四、反方观点与反例
+五、信息缺口与下一步核验清单
+六、可以继续追问我的 5 个问题</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">T2</span> <h3 style="margin-top:8px">T2 · 投资假设红队 / 反方质询器</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="1">复制此模板</button> <a class="core-button small" href="/tools/red-team/">打开对应工具 →</a> </div> </div> <p class="ai-template-scene">你已经有一份投资逻辑，希望 AI 只扮演反方，不重复看多理由，而是找出隐含假设、否证指标、历史/制度边界和会计质量问题。</p> <pre class="ai-output-pre" data-tpl-prompt="1">你是只做反方质询的研究编辑，不给买卖建议，也不判断我的结论对错。以下是我的投资逻辑：
+{{粘贴投资逻辑、关键假设、催化剂、已识别风险；请删除账户与持仓等隐私信息}}
+时间视角：{{短期 / 中期 / 长期}}。
+
+请严格按以下结构输出：
+一、用三句话复述我的逻辑：市场共识、我的分歧点、我依赖的关键事实。
+二、反方质询：写出最强的反方版本，并追问“当前价格已经隐含了什么假设”。
+三、否证指标：把所有关键假设改写成“可观测指标 + 阈值 + 时间窗口”。
+四、历史与制度边界：列出两条可能不成立的历史类比，说明制度、会计或利率环境差异。
+五、财务与会计质量：指出最可能被口径或一次性项目美化的环节。
+六、行为偏差：我可能因为什么叙事、持仓或近期表现而高估自己。
+七、信息缺口：列出必须回到原始文件核验的 8 项资料。
+八、追问：给我 5 个用来继续检验逻辑的问题。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">T3</span> <h3 style="margin-top:8px">T3 · AI 输出核验与来源检查表</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="2">复制此模板</button> <a class="core-button small" href="/tools/output-verifier/">打开对应工具 →</a> </div> </div> <p class="ai-template-scene">拿到一段 AI 投资研究输出后，需要把它拆成可核对的主张，逐条补充来源、单位、时间、反例与状态，避免把流畅的表述误当作可靠证据。</p> <pre class="ai-output-pre" data-tpl-prompt="2">你是一名事实核验编辑。请只做结构化整理，不替我判断真伪，不给投资建议。
+以下是一段 AI 输出：
+{{粘贴待核验文本}}
+
+请输出一张 Markdown 表格，列为：
+| 主张 | 来源（原文是否给出？需补什么原始文件？） | 单位/币种 | 报告期/时间 | 反例或证伪条件 | 状态 |
+逐条拆分，不要合并不同意思的句子；如果原句没有给出处，来源列写“待补充”，不要编造。
+另列出：1）绝对化或强因果措辞；2）数字缺单位/期间之处；3）需要打开原始文件核对的最优先 5 项。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="data"> <div class="ai-output-head"> <div> <span class="core-pill">T4</span> <h3 style="margin-top:8px">T4 · 财报 / 宏观数据解读模板</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="3">复制此模板</button> <a class="core-button small" href="/tools/data-template/">打开对应工具 →</a> </div> </div> <p class="ai-template-scene">拿到一份财报、公告或宏观数据页面，希望 AI 按统一口径整理数据、标出异常点与缺失项，而不是给一段没有出处的“业绩总结”。</p> <pre class="ai-output-pre" data-tpl-prompt="3">你是一名严谨的财务与数据解读编辑，不是投资顾问。请解读以下 {{数据类型：利润表/资产负债表/现金流量表/宏观指标/估值数据}}：
+- 对象/指标：{{名称}}
+- 报告期/数据截至：{{期间}}
+- 币种与单位：{{币种与单位}}
+- 原始来源：{{文件页码或官方页面链接}}
+
+要求：
+1. 不要凭记忆补数；原文没有的数字写“缺失/待补充”。
+2. 每个数字注明来源、币种与单位、期间、口径（合并/母公司、经审计/未审计、同比/环比、年化/未年化）。
+3. 分开“已披露事实 / 计算得出 / 假设 / 观点”，计算项写出公式与输入。
+4. 至少列出 3 个异常点或管理层口径问题（如利润与经营现金流背离、应收/存货/资本化开支、一次性项目、股本稀释）。
+5. 列出缺失数据与下一步核验清单；不提供评级、目标价、买卖建议或收益承诺。
+
+输出：一、口径与边界；二、核心数据表（项目｜数值｜单位｜期间｜口径/公式｜来源｜核验状态）；三、关键变化与驱动；四、异常点与反例；五、缺失数据与核验清单；六、5 个追问。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">T5</span> <h3 style="margin-top:8px">T5 · AI 工具 / 模型选择向导</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="4">复制此模板</button> <a class="core-button small" href="/tools/tool-selector/">打开对应工具 →</a> </div> </div> <p class="ai-template-scene">准备用 AI 完成一项研究、数据处理、文档阅读或翻译任务，需要先确定用哪一类工具、如何拆分计算与生成、哪些内容不能上传。</p> <pre class="ai-output-pre" data-tpl-prompt="4">你是一名审慎的研究与数据助理，不是投资顾问。我的任务类型是 {{资料检索 / 数据分析 / 长文档阅读 / 表格 / 代码 / 写作 / 翻译 / 反方质询}}，资料敏感度为 {{公开 / 内部 / 机密 / 个人持仓或账户}}，期望输出为 {{研究备忘录 / 表格 / 演示提纲 / 代码 / 清单}}。
+
+请先不要直接完成研究结论，而是输出：
+1. 这项任务适合哪一类工具（带联网检索的对话 AI / 可执行计算的数据或代码环境 / 表格公式 / 本地离线模型 / 文档阅读工具），并说明为什么；
+2. 生成与计算如何分工：哪些步骤必须用表格或脚本复算，哪些内容不能交给模型口算；
+3. 隐私与合规边界：哪些数据绝不能粘贴到在线工具，上传前需要如何脱敏；
+4. 一份 5—7 步工作流；
+5. 可以直接复制给主工具的提问模板（包含事实/推算/假设/观点分开、来源与口径、反例、不提供买卖建议等约束）；
+6. 输出前的核验清单。
+
+不要推荐具体品牌或声称做过产品横评；不要给出买卖建议或收益承诺。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="review"> <div class="ai-output-head"> <div> <span class="core-pill">T6</span> <h3 style="margin-top:8px">T6 · 组合复盘与行为检查清单</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="5">复制此模板</button> <a class="core-button small" href="/tools/portfolio-review/">打开对应工具 →</a> </div> </div> <p class="ai-template-scene">在季度复盘、连续亏损或想追涨/恐慌卖出时，用脱敏后的组合约束检查风险暴露与行为偏差，而不是让 AI 推荐“该买什么”。</p> <pre class="ai-output-pre" data-tpl-prompt="5">你是一名只做结构化复盘的研究编辑，不给买卖建议，不预测涨跌。以下是我脱敏后的组合约束（不含具体持仓名称、账户或金额）：
+- 最大单一持仓占比：{{X%}}
+- 资产类别：{{权益 / 固收 / 现金 / 商品 / 加密 / 房地产 / 其他}}
+- 资金期限/流动性需求：{{短期 / 中期 / 长期 / 不确定}}
+- 是否使用杠杆：{{是 / 否}}
+- 最近决策或情绪笔记：{{每行一条，脱敏描述}}
+- 复盘期限视角：{{短期 / 中期 / 长期}}
+
+请输出：
+1. 风险暴露检查：集中度、相关性/分散化、流动性、杠杆、期限匹配，并标出哪些只是需要我补充的信息；
+2. 最近决策复盘问题：区分事先规则与临时情绪决定；
+3. 行为偏差检查清单（确认偏误、锚定、损失厌恶、近因、过度自信、从众、报复性交易、心理账户、计划漂移等）；
+4. 帮我向自己提出的 10 个中性问题；
+5. 一份待我决定的规则草案（仓位上限、现金缓冲、再平衡阈值、杠杆降杠杆规则、复盘频率）。
+
+不要推荐具体资产、比例或买卖时点；不要假设我还有其他未提供的信息。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">P07</span> <h3 style="margin-top:8px">P07 · 宏观数据速读</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="6">复制此模板</button>  </div> </div> <p class="ai-template-scene">拿到一份 CPI、就业或 PMI 发布，希望按口径、变化、分项和反例快速整理，而不是只看标题。</p> <pre class="ai-output-pre" data-tpl-prompt="6">请按以下结构解读 {{数据名称}}（发布机构：{{机构}}，报告期：{{期间}}，来源：{{链接或文件页码}}）：
+1. 口径：定义、覆盖范围、季调与否、名义/实际、同比/环比。
+2. 核心表：指标｜发布值｜修订前值｜同比｜环比｜单位｜来源｜状态。
+3. 变化：与三个月均值、历史分位相比，列出最大贡献与拖累分项。
+4. 异常与反例：至少两条可能推翻简单解读的因素（修订、基期、权重变化）。
+5. 缺失数据与值得追问的 5 个问题。
+不要预测下一次数据，不给买卖建议；没有来源的数字写“待补”。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">P08</span> <h3 style="margin-top:8px">P08 · 财报电话会摘要</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="7">复制此模板</button>  </div> </div> <p class="ai-template-scene">把电话会纪要整理成可核对的数字、口径变化、资本配置与问答冲突。</p> <pre class="ai-output-pre" data-tpl-prompt="7">请整理以下财报电话会材料（公司：{{名称}}，期间：{{期间}}，材料：{{我提供的纪要/摘录}}）。
+输出：
+一、可核对事实（数字｜口径｜来源段落；没有就写未披露）。
+二、管理层预计与假设（明确标注为前瞻表述，不是事实）。
+三、量价拆分、利润率与资本开支驱动。
+四、资本配置：回购、分红、并购、债务与现金流匹配。
+五、问答冲突：分析师反复追问但未正面回答的问题。
+六、需要回到公告页码核验的 5 项。
+不要复述看多叙事，不给目标价或买卖建议。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">P09</span> <h3 style="margin-top:8px">P09 · 年报风险变化对比</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="8">复制此模板</button>  </div> </div> <p class="ai-template-scene">对比两年年报/10-K 的风险因素与管理层讨论，找出新增、删除和措辞变化。</p> <pre class="ai-output-pre" data-tpl-prompt="8">请对比以下两份年报/10-K（今年：{{文件}}；去年：{{文件}}）的风险因素与管理层讨论：
+1. 逐项列出新增、删除、改写的风险段落（引用原文短句与页码）。
+2. 标出会计政策、分部划分、客户集中度与一次性项目的变化。
+3. 判断哪些变化可能对应真实经营变化，哪些只是措辞调整；给出反例。
+4. 列出需要核对的具体财务数字与页码。
+5. 输出“待核验”表：项目｜今年表述｜去年表述｜差异｜核验状态。
+不要猜测未披露信息，不给投资建议；找不到原文写“未找到”。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">P10</span> <h3 style="margin-top:8px">P10 · 估值假设压力测试</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="9">复制此模板</button>  </div> </div> <p class="ai-template-scene">检查估值模型里最脆弱的增长、利润率、折现率与期限假设，不预测股价。</p> <pre class="ai-output-pre" data-tpl-prompt="9">请对以下估值假设做压力测试（对象：{{名称}}，我提供的假设：{{增长/利润率/折现率/期限}}）：
+1. 列出每个假设的当前值、依据来源与敏感性方向。
+2. 至少做三组反向情景：增长下调、利润率回落、折现率上升；说明对估值区间的影响。
+3. 指出哪些假设最容易被叙事或近期表现高估；给出反例。
+4. 列出需要回到原始财报/公告核验的输入。
+5. 明确声明这不是目标价或买卖建议。
+不要补造市场数据；缺失输入写“待补”。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">P11</span> <h3 style="margin-top:8px">P11 · 可比公司矩阵</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="10">复制此模板</button>  </div> </div> <p class="ai-template-scene">按统一口径整理可比公司，避免把不同会计、币种和业务结构的公司直接排名。</p> <pre class="ai-output-pre" data-tpl-prompt="10">请为 {{公司/行业}} 建立可比公司矩阵。候选公司：{{列表}}。
+列：公司｜业务描述｜报告币种｜市值日期｜PE(TTM)｜EV/EBITDA｜收入增速｜毛利率｜净债务/EBITDA｜来源与口径｜核验状态。
+要求：
+1. 先说明每家业务可比性，不要为了凑数纳入不可比公司。
+2. 所有倍数注明 TTM/静态/预测、是否调整、是否稀释。
+3. 标出至少三处口径差异（财年、租赁、少数股东、非经常项目）。
+4. 不做“最便宜”排名，不给投资建议；无法找到的数字写“待补”。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">P12</span> <h3 style="margin-top:8px">P12 · ETF 持仓穿透提问</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="11">复制此模板</button>  </div> </div> <p class="ai-template-scene">分析 ETF 的前十大、行业、地区、权重规则与重叠持仓，不只看基金名称。</p> <pre class="ai-output-pre" data-tpl-prompt="11">请对 ETF {{代码/名称}} 做持仓穿透分析（我提供：{{前十大/行业/地区/费率/跟踪误差}}；没有的写“待补”）：
+1. 前十大权重合计与最大单一持仓占比。
+2. 行业与地区集中度；是否与 {{现有持仓类别}} 重叠。
+3. 指数权重规则、再平衡频率、单只上限与换手。
+4. 费率、流动性、折溢价、跟踪误差与证券借贷/衍生品使用。
+5. 至少两条反例：指数集中导致的风险或标签与持仓不符。
+不要推荐买卖；所有数据注明来源与日期。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">P13</span> <h3 style="margin-top:8px">P13 · 债券久期与凸性说明</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="12">复制此模板</button>  </div> </div> <p class="ai-template-scene">解释利率变化对债券价格的影响，区分久期、凸性、信用利差与收益率曲线。</p> <pre class="ai-output-pre" data-tpl-prompt="12">请解释 {{债券/组合}} 的利率敏感性（我提供：{{久期、凸性、票息、到期日、收益率}}）。
+1. 用公式说明修正久期与凸性对价格变化的近似影响，并举例 ±100bp。
+2. 区分利率风险、信用利差风险、流动性风险与再投资风险。
+3. 指出凸性在利率大幅变动时为何重要，给出一个反例说明仅看久期的误差。
+4. 列出需要核对的数据与口径（收益率类型、应计利息、期权条款）。
+5. 不预测利率，不提供买卖建议；缺失数据写“待补”。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="research-loop"> <div class="ai-output-head"> <div> <span class="core-pill">P14</span> <h3 style="margin-top:8px">P14 · 央行声明逐句对比</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="13">复制此模板</button>  </div> </div> <p class="ai-template-scene">比较两次央行声明与发布会要点，记录措辞变化与预测调整，而不是贴“鹰派/鸽派”标签。</p> <pre class="ai-output-pre" data-tpl-prompt="13">请对比两次央行材料（本次：{{文本}}；上次：{{文本}}）。
+1. 逐句列出新增、删除、改词的句子（附原文）。
+2. 汇总增长、通胀、就业与风险表述的变化方向。
+3. 分开整理经济预测调整与发布会问答补充。
+4. 标出反对票或委员会分歧（如有）。
+5. 列出市场已定价与可能意外的观察点，但不预测资产涨跌、不给交易建议。
+缺失内容写“未提供”，不要凭记忆补充。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="data"> <div class="ai-output-head"> <div> <span class="core-pill">P15</span> <h3 style="margin-top:8px">P15 · 通胀分项拆解</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="14">复制此模板</button>  </div> </div> <p class="ai-template-scene">拆解 CPI/PCE 分项贡献与粘性，区分能源食品冲击和持久压力。</p> <pre class="ai-output-pre" data-tpl-prompt="14">请拆解 {{CPI/PCE 报告}} 的分项贡献（数据：{{我提供的表格或链接}}，期间：{{期间}}）：
+1. 总指数同比/环比与核心同比/环比。
+2. 贡献最大的三个正向与三个负向分项（含权重与贡献百分点，计算过程写出）。
+3. 区分波动分项（能源、食品）与粘性分项（房租、医疗服务、服务）。
+4. 至少两条反例：权重变化、季调因子、基期效应可能如何扭曲读数。
+5. 待核验清单。
+不预测政策或资产价格，不给投资建议。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="data"> <div class="ai-output-head"> <div> <span class="core-pill">P16</span> <h3 style="margin-top:8px">P16 · 回测偏差检查</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="15">复制此模板</button>  </div> </div> <p class="ai-template-scene">在相信一个回测或策略之前，检查前视偏差、幸存者偏差、交易成本与样本外验证。</p> <pre class="ai-output-pre" data-tpl-prompt="15">请审计以下回测描述（策略：{{描述}}；数据：{{来源/期间}}；结果：{{指标}}）：
+1. 数据：是否使用当时可得的数据？有无前视、幸存者、复权或修订偏差？
+2. 样本：起止期是否覆盖不同利率/波动环境？参数是否在样本内调优？
+3. 交易：是否计入佣金、滑点、冲击成本、税与借券费？
+4. 统计：样本量、置信区间、最大回撤与多重检验问题。
+5. 样本外与滚动验证是否存在？给出至少三条会推翻结论的反例。
+不要因为回测收益高就认可策略；不构成投资建议。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="data"> <div class="ai-output-head"> <div> <span class="core-pill">P17</span> <h3 style="margin-top:8px">P17 · 情景矩阵模板</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="16">复制此模板</button>  </div> </div> <p class="ai-template-scene">用利率、增长、汇率与流动性情景检查假设和组合脆弱点。</p> <pre class="ai-output-pre" data-tpl-prompt="16">请为 {{对象/组合}} 建立情景矩阵（我提供的约束：{{比例/期限/杠杆}}）。
+列：情景｜触发条件｜受影响的假设｜最先观察到的指标｜组合/逻辑的脆弱点｜事先写好的应对规则。
+情景至少包含：利率 ±100—200bp、增长低于预期、汇率大幅波动、流动性收紧。
+要求：
+1. 不写概率预测，不写目标价或买卖建议。
+2. 每个情景给出至少一条反例（为什么可能不传导）。
+3. 列出需要补充的数据与核验项。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="data"> <div class="ai-output-head"> <div> <span class="core-pill">P18</span> <h3 style="margin-top:8px">P18 · 来源笔记表</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="17">复制此模板</button>  </div> </div> <p class="ai-template-scene">把网页、报告或公告整理成可核验的来源笔记，保留页码、日期、口径与引文。</p> <pre class="ai-output-pre" data-tpl-prompt="17">请把以下材料整理成来源笔记表（材料：{{链接/文本}}）：
+列：来源名称｜发布机构｜发布日期｜页码/章节｜关键事实或数字｜单位与期间｜原文短句｜许可/访问说明｜核验状态。
+要求：
+1. 只记录材料中确实存在的内容，找不到写“未找到”。
+2. 每个数字附单位、期间与计算口径（如有）。
+3. 区分事实、推算与观点。
+4. 不要编造链接、作者或页码。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="data"> <div class="ai-output-head"> <div> <span class="core-pill">P19</span> <h3 style="margin-top:8px">P19 · 数据字典生成</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="18">复制此模板</button>  </div> </div> <p class="ai-template-scene">为表格或数据集生成数据字典，明确字段定义、单位、缺失值与口径。</p> <pre class="ai-output-pre" data-tpl-prompt="18">请为以下数据表生成数据字典（列名与示例：{{我提供的表头/样例}}）：
+列：字段名｜中文含义｜类型｜单位/币种｜口径/公式｜允许值或范围｜缺失值处理｜来源｜备注。
+要求：
+1. 不确定的字段标“待确认”，不要猜测。
+2. 指出可能的单位不一致、日期格式、重复行与异常值风险。
+3. 给出三条数据质量检查规则（可用公式/SQL 思路描述）。
+不要输出虚构的数据行。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P20</span> <h3 style="margin-top:8px">P20 · 图表批评清单</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="19">复制此模板</button>  </div> </div> <p class="ai-template-scene">检查一张图是否误导：坐标轴、单位、样本期、配色、口径与缺失值。</p> <pre class="ai-output-pre" data-tpl-prompt="19">请用核对清单批评以下图表描述（图：{{链接/描述}}；数据：{{来源/期间}}）：
+1. 标题与轴标签是否说明指标、单位、期间？纵轴是否从零开始，若截断是否显著标注？
+2. 数据是否可比（口径、季调、币种、通货膨胀调整）？有无缺失值被连线掩盖？
+3. 图型是否合适？有无双轴、3D、面积夸大或只标颜色不标形状？
+4. 图注是否说明来源、截止日、局限与“不构成预测”？
+5. 给出三条改进建议与一条可能被图误导的反例。
+不要替图表补造数据。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P21</span> <h3 style="margin-top:8px">P21 · 加密资产反方质询</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="20">复制此模板</button>  </div> </div> <p class="ai-template-scene">对加密资产投资逻辑做反方质询，聚焦代币经济、流动性、监管与托管风险。</p> <pre class="ai-output-pre" data-tpl-prompt="20">请只做加密资产投资逻辑的反方质询（逻辑：{{我的逻辑}}；请先删除账户与持仓信息）。
+1. 代币需求来源是什么？解锁/增发/通胀与手续费捕获如何影响供给？
+2. 链上活跃度、真实收益与估值之间有何缺口？
+3. 监管、交易所/托管、跨链桥与稳定币风险分别是什么？
+4. 流动性、滑点与极端行情下的清算风险如何？
+5. 列出至少五条否证指标（指标+阈值+时间窗口）与需要核验的原始来源。
+不评价短期涨跌，不给买卖建议或目标价。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P22</span> <h3 style="margin-top:8px">P22 · 组合归因提问</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="21">复制此模板</button>  </div> </div> <p class="ai-template-scene">在不知道具体持仓的情况下，生成收益/风险归因的复盘问题与数据清单。</p> <pre class="ai-output-pre" data-tpl-prompt="21">请只生成组合归因的提问清单，不要求我提供持仓名称或账户（已知约束：{{期限/资产类别/流动性}}）：
+1. 收益来自资产配置、证券选择、行业/地区暴露还是择时？分别需要什么数据？
+2. 风险来自集中度、相关性、久期、汇率还是杠杆？
+3. 基准选得是否合理？税与交易成本如何影响？
+4. 列出至少五条“可能只是运气/风格”的反例。
+5. 输出需要向数据提供方/自己的 10 个问题与核验清单。
+不给买卖建议，不预测收益。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P23</span> <h3 style="margin-top:8px">P23 · 再平衡政策草案</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="22">复制此模板</button>  </div> </div> <p class="ai-template-scene">起草一份由你自己决定的再平衡规则草案，明确目标区间、触发条件与检查频率。</p> <pre class="ai-output-pre" data-tpl-prompt="22">请起草一份再平衡规则草案（我的约束：{{资产类别/期限/流动性/税费关注}}）。
+包含：
+1. 目标权重与允许偏离区间（用变量占位，不替我填具体比例）。
+2. 检查频率与执行触发（日历日期 vs 偏离带）。
+3. 现金流优先顺序（新增资金、分红、卖出）。
+4. 税费、交易成本与赎回限制的检查项。
+5. 记录模板：日期｜资产｜再平衡前权重｜后权重｜原因｜成本｜核验。
+明确声明不是投资建议或比例推荐，具体数值由我决定。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P24</span> <h3 style="margin-top:8px">P24 · 行为日志复盘</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="23">复制此模板</button>  </div> </div> <p class="ai-template-scene">把一段时间的交易/决策笔记整理成行为偏差清单，不评价对错、不荐股。</p> <pre class="ai-output-pre" data-tpl-prompt="23">请只做行为日志复盘（以下为脱敏笔记，请先确保没有账户或持仓信息：{{笔记}}）。
+1. 按时间列出：决定｜事先规则｜当时情绪词｜结果已知/未知。
+2. 标注可能的偏差：确认偏误、锚定、损失厌恶、近因、过度自信、从众、报复性交易、心理账户、计划漂移。
+3. 对每条偏差给出一个反例问题，让我自己核对。
+4. 提出下一次决策前的三条最小纪律。
+不要评价某笔交易对错，不预测市场，不给买卖建议。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P25</span> <h3 style="margin-top:8px">P25 · 风险暴露核对清单</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="24">复制此模板</button>  </div> </div> <p class="ai-template-scene">用脱敏约束生成风险暴露检查清单，覆盖集中度、相关性、流动性、杠杆与期限。</p> <pre class="ai-output-pre" data-tpl-prompt="24">请根据以下脱敏约束生成风险暴露检查清单（最大单一持仓比例：{{X%}}；资产类别：{{类别}}；流动性需求：{{期限}}；是否杠杆：{{是/否}}）：
+1. 集中度：单一持仓、前五大合计、行业/地区重叠。
+2. 相关性：哪些资产可能在压力情景下同向波动？
+3. 流动性：现金缓冲、锁定期、赎回安排。
+4. 杠杆：回撤放大、利息、保证金与强平。
+5. 期限匹配与汇率暴露。
+每项给出“需要补充的数据”和“可观测预警指标”；不要给出配置比例或买卖建议。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P26</span> <h3 style="margin-top:8px">P26 · 研究备忘录提纲</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="25">复制此模板</button>  </div> </div> <p class="ai-template-scene">把零散材料整理成结构清晰、证据与观点分离的研究备忘录提纲。</p> <pre class="ai-output-pre" data-tpl-prompt="25">请把以下材料整理成研究备忘录提纲（主题：{{主题}}；时间视角：{{期限}}；材料：{{我提供的内容}}）：
+1. 问题与范围（研究什么、不研究什么）。
+2. 关键事实与数据（来源｜单位｜期间｜状态）。
+3. 推算与假设（公式与条件显式写出）。
+4. 反方与反例（至少三条）。
+5. 关键未知与核验清单。
+6. 结论强度（只写证据允许的结论，不给目标价或买卖建议）。
+不要补造缺失数据；无来源数字标注“待补”。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P27</span> <h3 style="margin-top:8px">P27 · 会议纪要转研究问题</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="26">复制此模板</button>  </div> </div> <p class="ai-template-scene">把会议或访谈纪要转成可核验的研究问题和待补数据，不把口头说法当事实。</p> <pre class="ai-output-pre" data-tpl-prompt="26">请把以下会议/访谈纪要转成研究问题清单（纪要：{{文本}}；请先确认不含机密或个人信息）：
+1. 列出被提到的可核验事实/数字（标注“待核验”，不要直接采信）。
+2. 区分管理层/参与者的观点、预测与承诺。
+3. 生成 10 个可回答的研究问题，标明需要的数据或文件。
+4. 列出 5 个需要回到原始文件核对的项目。
+5. 给出至少两条反例或替代解释。
+不要记录或推断个人隐私，不给投资建议。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="workflow"> <div class="ai-output-head"> <div> <span class="core-pill">P28</span> <h3 style="margin-top:8px">P28 · 表格公式审计</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="27">复制此模板</button>  </div> </div> <p class="ai-template-scene">检查表格或 AI 生成公式中的引用错误、硬编码、空值与口径风险。</p> <pre class="ai-output-pre" data-tpl-prompt="27">请审计以下表格公式或结构（我提供：{{公式/列名/样例，已脱敏}}）：
+1. 检查相对/绝对引用、跨表引用、硬编码数字与循环引用。
+2. 检查空值被当 0、日期/文本格式、单位与币种混用。
+3. 列出合计、去重与分组可能出错的三个位置。
+4. 给出可执行的复核步骤（抽查哪几行、如何重算）。
+5. 用表格输出：位置｜问题｜风险｜建议检查｜状态。
+不要编造单元格内容；不确定标“待确认”。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="data"> <div class="ai-output-head"> <div> <span class="core-pill">P29</span> <h3 style="margin-top:8px">P29 · 汇率暴露提问</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="28">复制此模板</button>  </div> </div> <p class="ai-template-scene">梳理收入、成本、债务与资产中的汇率暴露，区分交易风险、折算风险与经济风险。</p> <pre class="ai-output-pre" data-tpl-prompt="28">请为 {{公司/组合}} 生成汇率暴露检查清单（我提供的币种与大致比例：{{信息}}；没有写“待补”）：
+1. 区分交易暴露（收付汇）、折算暴露（报表换算）与经济暴露（竞争力/价格）。
+2. 列出收入、成本、债务、现金与投资的币种错配。
+3. 汇率变动 ±10% 时，对毛利、现金流与净值的影响需要哪些数据才能计算？
+4. 对冲工具（远期、期权、自然对冲）的成本与反例风险。
+5. 至少五条需要核验的原始披露与口径。
+不要预测汇率，不给套保或交易建议。</pre> </article><article class="ai-output-block ai-template-card" data-tpl-card data-category="review"> <div class="ai-output-head"> <div> <span class="core-pill">P30</span> <h3 style="margin-top:8px">P30 · 研究审计记录摘要</h3> </div> <div class="ai-actions"> <button type="button" class="core-button small" data-tpl-copy="29">复制此模板</button>  </div> </div> <p class="ai-template-scene">把一次研究的工具输入、来源、假设、计算与未决项汇总成可交接的审计记录。</p> <pre class="ai-output-pre" data-tpl-prompt="29">请把以下研究过程整理成审计记录（我提供：问题、来源、假设、计算、反例、未决项）：
+1. 研究问题与边界（时间视角、研究对象、不包含内容）。
+2. 来源清单（原始文件/数据库/链接、发布日期、抓取日期、许可）。
+3. 关键假设与证伪条件（指标+阈值+时间窗口）。
+4. 计算记录（公式、输入、单位、期间、复算方式）。
+5. 已知冲突与未决问题（谁与谁冲突、需要什么文件）。
+6. 结论状态：已核验/待核验/证据不足；最后更新日期。
+不要填造缺失信息，不写买卖建议；输出 Markdown。</pre> </article> </div> <p class="ai-status" data-tpl-status role="status" aria-live="polite"></p> <p class="chart-tick">仅在当前浏览器本地生成；不会上传输入，不使用 API Key，不保存到服务器。</p> <p class="chart-tick">页面模板由脚本从 content-ai-investing-guides-and-tools/prompts/ 同步生成；如页面与源文件不一致，以内容仓为准并重新构建。</p> </div> </section>  </main> <footer class="site-footer"> <div class="container footer-inner"> <div class="footer-brand"> <span class="footer-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="28px" width="28" height="28" alt class="mascot" loading="lazy" decoding="async"></span> <div> <strong>巫妖投资 51Invest</strong> <p class="footer-note">AI 投资工具箱帮助你把 AI 当作结构化研究助手：先提问、再反方质询、最后核验来源。所有工具默认在浏览器本地运行，不构成投资建议。</p> </div> </div> <nav class="footer-links" aria-label="页脚链接"> <a href="https://ai.51invest.com/">首页</a><a href="/tools/">AI 工具</a><a href="/method/">方法</a><a href="/boundaries/">风险与边界</a><a href="https://51invest.com/">返回主站</a> </nav> </div> </footer> <nav class="core-mobile-nav" aria-label="快捷导航"> <a class="core-mobile-link" href="https://51invest.com/" aria-label="首页" title="首页"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>    <path d="m3 10 9-7 9 7"></path><path d="M5 9v11h14V9"></path><path d="M9 20v-6h6v6"></path>             </svg> <span>首页</span> </a><a class="core-mobile-link" href="https://economics.51invest.com/" aria-label="经济学" title="经济学"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>经济学</span> </a><a class="core-mobile-link" href="https://curriculum.51invest.com/" aria-label="课程" title="课程"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>  <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"></path><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>               </svg> <span>课程</span> </a><a class="core-mobile-link" href="https://charts.51invest.com/" aria-label="图表" title="图表"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>图表</span> </a><a class="core-mobile-link active" href="https://ai.51invest.com/" aria-current="page" aria-label="AI 工具" title="AI 工具"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>                <path d="M9 3h6"></path><path d="M10 3v5L5 17a3 3 0 0 0 2.6 4h8.8a3 3 0 0 0 2.6-4L14 8V3"></path><path d="M7 15h10"></path> </svg> <span>AI 工具</span> </a> </nav><script type="module">var e=document.documentElement,t=[`auto`,`light`,`dark`],n=matchMedia(`(prefers-color-scheme: dark)`),r=()=>{let e=location.hostname.toLowerCase();return e===`51invest.com`||e.endsWith(`.51invest.com`)?`; Domain=.51invest.com`:``},i=()=>{let t=e.dataset.themeMode;return t===`light`||t===`dark`?t:`auto`},a=t=>{e.dataset.themeMode=t,e.dataset.theme=t===`auto`?n.matches?`dark`:`light`:t;try{localStorage.setItem(`51invest-theme`,t)}catch{}try{let e=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-theme=${t}; Path=/; Max-Age=31536000; SameSite=Lax${r()}${e}`}catch{}document.querySelectorAll(`[data-theme-toggle]`).forEach(e=>{let n=`label${t[0].toUpperCase()}${t.slice(1)}`,r=e.dataset[n];r&&(e.setAttribute(`aria-label`,r),e.setAttribute(`title`,r))})};document.querySelectorAll(`[data-theme-toggle]`).forEach(e=>{e.addEventListener(`click`,()=>{a(t[(t.indexOf(i())+1)%t.length])})}),a(i()),n.addEventListener(`change`,()=>{i()===`auto`&&a(`auto`)}),document.querySelectorAll(`[data-language-link]`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.dataset.languageLink;if(t===`zh`||t===`en`){try{localStorage.setItem(`51invest-language`,JSON.stringify(t))}catch{}try{let e=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-language=${t}; Path=/; Max-Age=31536000; SameSite=Lax${r()}${e}`}catch{}}})});</script> </body> </html><script type="module">var e=Array.from(document.querySelectorAll(`[data-tpl-card]`)),t=Array.from(document.querySelectorAll(`[data-tpl-filter]`)),n=document.querySelector(`[data-tpl-status]`),r=document.documentElement.lang.startsWith(`zh`)?`已复制模板`:`Template copied`,i=document.documentElement.lang.startsWith(`zh`)?`浏览器未授权剪贴板，请手动选择文本复制。`:`Clipboard unavailable — select the text and copy manually.`;t.forEach(n=>{n.addEventListener(`click`,()=>{let r=n.dataset.tplFilter??`all`;t.forEach(e=>e.setAttribute(`aria-pressed`,e===n?`true`:`false`)),e.forEach(e=>{e.hidden=r!==`all`&&e.dataset.category!==r})})});var a=async e=>{try{if(navigator.clipboard?.writeText)return await navigator.clipboard.writeText(e),!0}catch{}try{let t=document.createElement(`textarea`);t.value=e,t.style.position=`fixed`,t.style.opacity=`0`,document.body.appendChild(t),t.select();let n=document.execCommand(`copy`);return t.remove(),n}catch{return!1}};document.querySelectorAll(`[data-tpl-copy]`).forEach(e=>{e.addEventListener(`click`,async()=>{let t=e.dataset.tplCopy,o=await a(document.querySelector(`[data-tpl-prompt="${t}"]`)?.textContent??``);n&&(n.textContent=o?r:i)})});</script>
